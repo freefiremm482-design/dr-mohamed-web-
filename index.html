@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr Mohamed - خدمات تصميم وتطوير المواقع</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #e0f7fa, #f0f2f5);
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            padding: 50px 20px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #555;
+        }
+
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 10px;
+        }
+
+        .service {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 300px;
+            flex: 1 1 280px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+        }
+
+        .service i {
+            font-size: 50px;
+            color: #007bff;
+        }
+
+        .service h2 {
+            color: #007bff;
+            margin: 15px 0;
+        }
+
+        .service p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .service a.btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-top: 15px;
+            background: linear-gradient(to right, #007bff, #0056b3);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service a.btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        form {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px auto;
+            max-width: 450px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        form h3 {
+            color: #28a745;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+            box-sizing: border-box;
+        }
+
+        form textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        form button {
+            background: linear-gradient(to right, #28a745, #218838);
+            color: white;
+            border: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        form button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        #successMessage {
+            display: none;
+            text-align: center;
+            color: #28a745;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .contact-buttons {
+            margin: 40px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-buttons a {
+            display: inline-block;
+            padding: 15px 25px;
+            background: #25D366;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .contact-buttons a.email-btn {
+            background: #007bff;
+        }
+
+        .contact-buttons a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 500px) {
+            .services-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .service, form {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>مرحبا بك في Dr Mohamed</h1>
+        <p>خدمات تصميم وتطوير المواقع مع إمكانية الحجز والتواصل مباشرة</p>
+    </header>
+
+    <section class="services-container">
+        <div class="service">
+            <i class="fas fa-laptop-code"></i>
+            <h2>تصميم مواقع احترافية</h2>
+            <p>تصميم مواقع جذابة وسهلة الاستخدام مع تجربة مستخدم ممتازة.</p>
+        </div>
+
+        <div class="service">
+            <i class="fas fa-code"></i>
+            <h2>تطوير مواقع ديناميكية</h2>
+            <p>برمجة مواقع ديناميكية باستخدام أحدث تقنيات الويب.</p>
+        </div>
+
+        <div class="service">
+            <i class="fas fa-mobile-alt"></i>
+            <h2>تطبيقات ويب متجاوبة</h2>
+            <p>تطوير تطبيقات ويب متوافقة مع جميع الأجهزة والشاشات.</p>
+        </div>
+    </section>
+
+    <!-- نموذج الحجز -->
+    <form id="bookingForm" action="https://formspree.io/f/mvowqzgl" method="POST">
+        <h3>احجز خدمتك الآن</h3>
+        <label>الاسم:</label>
+        <input type="text" name="name" required>
+
+        <label>البريد الإلكتروني:</label>
+        <input type="email" name="email" required>
+
+        <label>الخدمة المطلوبة:</label>
+        <textarea name="service" required></textarea>
+
+        <label>رقم الهاتف:</label>
+        <input type="tel" name="phone" required>
+
+        <button type="submit">إرسال الحجز</button>
+        <div id="successMessage">تم إرسال الحجز بنجاح! سنتواصل معك قريباً.</div>
+    </form>
+
+    <!-- أزرار التواصل -->
+    <div class="contact-buttons">
+        <a href="https://wa.me/201063535636" target="_blank"><i class="fab fa-whatsapp"></i> تواصل عبر واتساب</a>
+        <a class="email-btn" href="mailto:mohamedabdulnabi767@gmail.com"><i class="fas fa-envelope"></i> البريد الإلكتروني</a>
+    </div>
+
+    <script>
+        const form = document.getElementById('bookingForm');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const data = new FormData(form);
+            fetch(form.action, {
+                method: "POST",
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if(response.ok) {
+                    successMessage.style.display = 'block';
+                    form.reset();
+                    setTimeout(() => { successMessage.style.display = 'none'; }, 5000);
+                } else {
+                    alert("حدث خطأ! حاول مرة أخرى.");
+                }
+            }).catch(error => {
+                alert("حدث خطأ! حاول مرة أخرى.");
+            });
+        });
+    </script>
+</body>
+</html>
